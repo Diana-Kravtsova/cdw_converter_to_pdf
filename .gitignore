@@ -1,0 +1,12 @@
+# Виртуальное окружение
+venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Настройки сред разработки (IDE)
+.idea/
+.vscode/
+*.suo
+*.user
